@@ -1,0 +1,74 @@
+{
+  "name": "sprites",
+  "displayName": "Sprites: AI Ads Agent (MCP)",
+  "description": "Run Google, Meta, LinkedIn, TikTok, Reddit and Microsoft ads from Copilot agent mode with the Sprites Ads MCP server. Every change approved by you.",
+  "version": "0.1.0",
+  "publisher": "sprites-ai",
+  "license": "MIT",
+  "icon": "icon.png",
+  "homepage": "https://www.sprites.ai/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sprites-ai/vscode-sprites"
+  },
+  "bugs": {
+    "url": "https://github.com/sprites-ai/vscode-sprites/issues"
+  },
+  "galleryBanner": {
+    "color": "#111111",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.101.0"
+  },
+  "categories": [
+    "AI",
+    "Chat",
+    "Other"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp server",
+    "ads",
+    "google ads",
+    "meta ads",
+    "facebook ads",
+    "linkedin ads",
+    "tiktok ads",
+    "reddit ads",
+    "microsoft ads",
+    "marketing",
+    "seo",
+    "copilot",
+    "agent"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "mcpServerDefinitionProviders": [
+      {
+        "id": "sprites",
+        "label": "Sprites"
+      }
+    ],
+    "commands": [
+      {
+        "command": "sprites.addMcpServer",
+        "title": "Add MCP server",
+        "category": "Sprites"
+      },
+      {
+        "command": "sprites.openDocs",
+        "title": "Open docs",
+        "category": "Sprites"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^3.6.0"
+  }
+}
