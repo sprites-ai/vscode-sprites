@@ -12,7 +12,8 @@ teams run their ads with Sprites.
 
 ## Install
 
-- **This extension** (VS Code 1.101+): install it and Sprites appears in the MCP servers list and in Copilot agent
+- **This extension** (VS Code 1.101+): [install from the Marketplace](https://marketplace.visualstudio.com/items?itemName=sprites-ai.sprites)
+  (`code --install-extension sprites-ai.sprites`) and Sprites appears in the MCP servers list and in Copilot agent
   mode's tools. Start it, sign in to Sprites when VS Code asks, and ask away.
 - **Install link, no extension:** open `vscode:mcp/install?%7B%22name%22%3A%22sprites%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.sprites.ai%2Fmcp%22%7D`
   (Insiders: `vscode-insiders:mcp/install?%7B%22name%22%3A%22sprites%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.sprites.ai%2Fmcp%22%7D`), or use the buttons above.
